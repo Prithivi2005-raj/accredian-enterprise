@@ -1,19 +1,25 @@
 export default function CTA() {
   return (
-    <section className="py-20 bg-blue-600 text-white text-center">
+    <section 
+    className="py-24 bg-gradient-to-r from-blue-600 to-blue-700 text-white">
+      <div className="max-w-5xl mx-auto px-6 text-center">
 
-      <h2 className="text-4xl font-bold">
-        Ready to Upskill Your Team?
-      </h2>
+        <h2 className="text-5xl font-bold">
+          Ready to Upskill Your Team?
+        </h2>
 
-      <p className="mt-4">
-        Schedule a free consultation with our experts.
-      </p>
+        <p className="mt-6 text-xl text-blue-100 max-w-3xl mx-auto">
+          Schedule a free consultation with our experts and discover how
+          Accredian can help your organization build future-ready talent.
+        </p>
 
-      <button className="mt-8 bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
-        Request Demo
-      </button>
+        <a href="#contact-form">
+          <button className="mt-10 bg-white text-blue-600 px-8 py-4 rounded-xl font-semibold shadow-lg hover:bg-gray-100 hover:shadow-2xl hover:scale-105 transition-all duration-300">
+            Request Demo
+          </button>
+        </a>
 
+      </div>
     </section>
   );
 }

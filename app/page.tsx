@@ -1,4 +1,5 @@
 import Hero from "./components/Hero";
+import LeadForm from "./components/LeadForm";
 import Stats from "./components/Stats";
 import Clients from "./components/Clients";
 import Edge from "./components/Edge";
@@ -20,6 +21,7 @@ export default function Home() {
 <FAQs />
 <Testimonials />
 <CTA />
+<LeadForm />
     </main>
   );
 }

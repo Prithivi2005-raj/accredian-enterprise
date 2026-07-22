@@ -1,52 +1,75 @@
-import { FaUsers, FaGraduationCap, FaStar, FaBuilding } from "react-icons/fa";
+import { FaUsers, FaBuilding, FaAward, FaGraduationCap } from "react-icons/fa";
 
 const stats = [
   {
-    icon: <FaBuilding className="text-4xl text-blue-600 mx-auto mb-4" />,
-    value: "100+",
-    label: "Enterprise Clients",
+    icon: <FaBuilding className="text-5xl text-blue-600 mx-auto mb-5" />,
+    number: "100+",
+    title: "Enterprise Clients",
   },
   {
-    icon: <FaUsers className="text-4xl text-blue-600 mx-auto mb-4" />,
-    value: "50K+",
-    label: "Learners",
+    icon: <FaUsers className="text-5xl text-blue-600 mx-auto mb-5" />,
+    number: "50K+",
+    title: "Professionals Trained",
   },
   {
-    icon: <FaGraduationCap className="text-4xl text-blue-600 mx-auto mb-4" />,
-    value: "95%",
-    label: "Completion Rate",
+    icon: <FaGraduationCap className="text-5xl text-blue-600 mx-auto mb-5" />,
+    number: "1000+",
+    title: "Learning Sessions",
   },
   {
-    icon: <FaStar className="text-4xl text-blue-600 mx-auto mb-4" />,
-    value: "4.8",
-    label: "Average Rating",
+    icon: <FaAward className="text-5xl text-blue-600 mx-auto mb-5" />,
+    number: "95%",
+    title: "Success Rate",
   },
 ];
 
 export default function Stats() {
   return (
-    <section id="stats" className="py-20 bg-gray-50">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="stats" className="py-24 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-6">
 
-        <h2 className="text-4xl font-bold text-center mb-12">
-          Our Impact
+        <h2 className="text-5xl font-extrabold text-center text-gray-900 mb-4">
+  Trusted by Leading Enterprises
         </h2>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <p className="text-center text-gray-600 mb-14">
+          Empowering organizations with future-ready workforce training.
+        </p>
+
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+
           {stats.map((item) => (
-           <div
-                key={item.label}
-                className="bg-white rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-8 text-center"
+            <div
+              key={item.title}
+              className="
+bg-white
+rounded-2xl
+p-8
+shadow-lg
+border
+border-transparent
+hover:border-blue-500
+hover:shadow-2xl
+hover:-translate-y-2
+transition-all
+duration-300
+text-center
+"
             >
               {item.icon}
-              <h3 className="text-4xl font-bold text-blue-600">
-                {item.value}
+
+              <h3 className="text-5xl font-extrabold text-blue-600 transition-transform duration-300 group-hover:scale-110">
+                <h3 className="text-5xl font-extrabold text-blue-600 tracking-tight"> </h3>
+                {item.number}
               </h3>
-              <p className="mt-3 text-gray-600">{item.label}</p>
+
+              <p className="mt-3 text-gray-600">
+                {item.title}
+              </p>
             </div>
           ))}
-        </div>
 
+        </div>
       </div>
     </section>
   );
